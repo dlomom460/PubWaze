@@ -1,0 +1,56 @@
+export interface Course {
+  id: string;
+  name: string;
+  faculty?: string;
+  department?: string;
+  description: string;
+}
+
+export const courses: Course[] = [
+  { id: "comm", name: "Communication", description: "Study of effective communication strategies and media" },
+  { id: "ling", name: "Linguistics", description: "Scientific study of language and its structure" },
+  { id: "intrel", name: "International Relations and Diplomacy", description: "Global politics, diplomacy, and international affairs" },
+  { id: "busadmin", name: "Business Administration", faculty: "Dr. Various", description: "Comprehensive business management and administration" },
+  { id: "pr", name: "Public Relations", description: "Strategic communication and reputation management" },
+  { id: "pubmgmt", name: "Public Management", description: "Public sector administration and governance" },
+  { id: "devfin", name: "Development Finance", faculty: "Denisia Mangue", description: "Financial systems for economic development" },
+  { id: "hosp", name: "Hospitality", faculty: "Mahlet Tadiwos-Salu", description: "Hotel and hospitality management" },
+  { id: "crwrite", name: "Creative Writing", faculty: "Zunaid Mansoor", description: "Fiction, non-fiction, and creative storytelling" },
+  { id: "prompteng", name: "Prompt Engineering and Programming", description: "AI prompting and software development" },
+  { id: "ai", name: "Artificial Intelligence", description: "Machine learning, neural networks, and AI systems" },
+  { id: "carp", name: "Carpentry", description: "Woodworking and construction techniques" },
+  { id: "log", name: "Logistics", description: "Supply chain and operations management" },
+  { id: "theo", name: "Theology", faculty: "Craig Nelson", description: "Religious studies and theological discourse" },
+  { id: "nurs", name: "Nursing", faculty: "Nombuso Ramokgopa/Elsie Ramokgopa", description: "Healthcare and patient care" },
+  { id: "ins", name: "Insurance", description: "Risk management and insurance products" },
+  { id: "wealth", name: "Wealth Planning and Personal Financial Management", description: "Financial planning and wealth management" },
+  { id: "services", name: "Services", description: "Service industry management" },
+  { id: "intel", name: "Intelligence", faculty: "Dr Ntandazo Sifolo", description: "Intelligence analysis and operations" },
+  { id: "tourism", name: "Tourism", faculty: "Dr Portia Pearl Sifolo", description: "Tourism management and sustainable tourism" },
+  { id: "edu", name: "Education", description: "Teaching methodologies and educational theory" },
+  { id: "psych", name: "Psychology", faculty: "Dr Senathi Fisha", description: "Human behavior and mental processes" },
+  { id: "psych2", name: "Psychiatry", description: "Mental health diagnosis and treatment" },
+  { id: "occther", name: "Occupational Therapy", description: "Therapeutic interventions for daily living" },
+  { id: "pubsafe", name: "Public Safety Studies", description: "Emergency management and public safety" },
+  { id: "compmath", name: "Computational Mathematics", description: "Applied mathematics and computation" },
+  { id: "surg", name: "Surgery", description: "Surgical techniques and procedures" },
+  { id: "intmed", name: "Internal Medicine", description: "Adult internal medicine and diagnostics" },
+  { id: "epi", name: "Epidemiology", description: "Disease patterns and public health" },
+  { id: "biomed", name: "Biomedical Engineering", description: "Engineering solutions for healthcare" },
+  { id: "agro", name: "Agronomy", description: "Crop science and soil management" },
+  { id: "animal", name: "Animal Science", description: "Animal husbandry and livestock management" },
+  { id: "agrecon", name: "Agricultural Economics", description: "Economics of agricultural production" },
+  { id: "soil", name: "Soil and Water Systems", description: "Soil science and water resource management" },
+  { id: "criminv", name: "Criminal Investigation", description: "Crime scene investigation and forensics" },
+  { id: "cyber", name: "Cybercrime and Digital Forensics", description: "Digital crime investigation" },
+  { id: "intelstud", name: "Intelligence Studies", description: "Intelligence gathering and analysis" },
+  { id: "compol", name: "Community Policing", description: "Community-based law enforcement" },
+  { id: "constlaw", name: "Constitutional Law", description: "Constitutional principles and rights" },
+  { id: "commlaw", name: "Commercial Law", description: "Business and commercial legal frameworks" },
+  { id: "intlaw", name: "International Law", description: "Global legal systems and treaties" },
+  { id: "techlaw", name: "Technology Law", description: "Legal aspects of technology and innovation" },
+  { id: "astrophys", name: "Astrophysics", description: "Physics of celestial objects and phenomena" },
+  { id: "quantum", name: "Quantum Physics", description: "Quantum mechanics and particle physics" },
+  { id: "matsci", name: "Materials Science", description: "Properties and applications of materials" },
+  { id: "orgchem", name: "Organic Chemistry", description: "Chemistry of carbon compounds" },
+];
